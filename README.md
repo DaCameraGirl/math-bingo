@@ -49,3 +49,18 @@ Song links are optional YouTube music breaks and open externally. 🎶
 ---
 
 *Built with 💛 for Jaxon!*
+
+# math-bingo
+
+A public project by DaCameraGirl.
+
+## Live demo
+
+https://dacameragirl.github.io/Jaxons_Potty_Time_2/
+
+
+## Portfolio status
+
+Public project repository. Existing documentation and multilingual content are preserved. Live-link information is included only from verified repository metadata. No application audit, gameplay test, build, dependency install, or deployment change is claimed.
+
+
